@@ -50,6 +50,6 @@ pm2 start bot.js --name "Nova"
 ```
 
 ## Next Steps
-- [[Configuration Guide]()](link_placeholder)
-- [[Commands & Features]()](link_placeholder)
+- [[Configuration Guide](https://github.com/Aardenfell/Cosmo/wiki/Configuration-Guide)]
+- [[Commands & Interactions](https://github.com/Aardenfell/Cosmo/wiki/Commands-&-Interactions)]
 - [[Troubleshooting]()](link_placeholder)

@@ -18,7 +18,7 @@ Nova listens for user activity and responds based on predefined triggers, comman
 
 ## Next Steps
 To get started with Nova, check out:
-- [[Setup & Installation](https://chatgpt.com/g/g-p-67c8ade5fbf08191a794c5628247d03b-dd-discord-bot/c/link_placeholder)](link_placeholder)
-- [[Configuration](https://chatgpt.com/g/g-p-67c8ade5fbf08191a794c5628247d03b-dd-discord-bot/c/link_placeholder)](link_placeholder)
-- [[Commands & Interactions](https://chatgpt.com/g/g-p-67c8ade5fbf08191a794c5628247d03b-dd-discord-bot/c/link_placeholder)](link_placeholder)
-- [[Troubleshooting](https://chatgpt.com/g/g-p-67c8ade5fbf08191a794c5628247d03b-dd-discord-bot/c/link_placeholder)](link_placeholder)
+- [[Setup & Installation]()](link_placeholder)
+- [[Configuration]()](link_placeholder)
+- [[Commands & Interactions]()](link_placeholder)
+- [[Troubleshooting](https://github.com/Aardenfell/Cosmo/wiki/Setup-&-Installation)](link_placeholder)

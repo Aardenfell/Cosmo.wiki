@@ -19,6 +19,6 @@ Nova listens for user activity and responds based on predefined triggers, comman
 ## Next Steps
 To get started with Nova, check out:
 - [[Setup & Installation](https://github.com/Aardenfell/Cosmo/wiki/Setup-&-Installation)]
-- [[Configuration Guide]()](link_placeholder)
-- [[Commands & Features]()](link_placeholder)
+- [[Configuration Guide](https://github.com/Aardenfell/Cosmo/wiki/Configuration-Guide)]
+- [[Commands & Interactions](https://github.com/Aardenfell/Cosmo/wiki/Commands-&-Interactions)]
 - [[Troubleshooting]()](link_placeholder)

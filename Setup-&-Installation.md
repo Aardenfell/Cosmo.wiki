@@ -20,49 +20,20 @@ cd nova
 npm install
 ```
 
-## Configuration
-Nova uses a `config.json` file for settings. Modify `config.json` to fit your server's needs.
+## Basic Configuration
+Nova uses a `config.json` file for settings. At a minimum, you need to update the following fields before running the bot:
 
-### Example `config.json`
 ```json
 {
-    "prefix": "!",
     "token": "YOUR_BOT_TOKEN",
-    "owner": "YOUR_DISCORD_ID",
     "client_id": "YOUR_BOT_CLIENT_ID",
-    "test_guild_id": "YOUR_TEST_GUILD_ID",
-    "twitch": {
-        "client_id": "YOUR_TWITCH_CLIENT_ID",
-        "client_secret": "YOUR_TWITCH_CLIENT_SECRET",
-        "announce_channel": "CHANNEL_ID"
-    },
-    "youtube": {
-        "api_key": "YOUR_YOUTUBE_API_KEY",
-        "announce_channel": "CHANNEL_ID"
-    },
-    "permissions": {
-        "admin": "ROLE_ID",
-        "moderator": "ROLE_ID",
-        "content_notifier": "ROLE_ID"
-    },
-    "welcome": {
-        "channel_id": "CHANNEL_ID",
-        "image_url": "WELCOME_IMAGE_URL",
-        "thumbnail_url": "THUMBNAIL_IMAGE_URL"
-    },
-    "leveling": {
-        "enabled": true,
-        "xp_methods": {
-            "message_xp": { "enabled": true, "min_xp": 5, "max_xp": 15, "cooldown": 60 },
-            "voice_xp": { "enabled": true, "min_xp": 10, "max_xp": 20, "cooldown": 300 },
-            "reaction_xp": { "enabled": true, "min_xp": 3, "max_xp": 10, "cooldown": 90 }
-        },
-        "level_formula": { "multiplier": 1, "base_xp": 100 },
-        "levelup_messages": { "enabled": true, "channel_id": "CHANNEL_ID" }
-    }
+    "test_guild_id": "YOUR_TEST_GUILD_ID"
 }
 ```
-Replace all `YOUR_*` placeholders with actual values from your Discord, Twitch, and YouTube setups.
+
+Replace `YOUR_*` placeholders with actual values from your Discord setup. This ensures the bot can authenticate and function in your test guild.
+
+For a **detailed breakdown** of Nova's configuration options, visit the **[[Configuration Guide](https://chatgpt.com/g/g-p-67c8ade5fbf08191a794c5628247d03b-dd-discord-bot/c/link_placeholder)](link_placeholder)**.
 
 ## Running the Bot
 ### Development Mode
@@ -79,5 +50,6 @@ pm2 start bot.js --name "Nova"
 ```
 
 ## Next Steps
+- [[Configuration Guide]()](link_placeholder)
 - [[Commands & Features]()](link_placeholder)
 - [[Troubleshooting]()](link_placeholder)

@@ -79,5 +79,5 @@ pm2 start bot.js --name "Nova"
 ```
 
 ## Next Steps
-- [[Commands & Features](https://chatgpt.com/g/g-p-67c8ade5fbf08191a794c5628247d03b-dd-discord-bot/c/link_placeholder)](link_placeholder)
-- [[Troubleshooting](https://chatgpt.com/g/g-p-67c8ade5fbf08191a794c5628247d03b-dd-discord-bot/c/link_placeholder)](link_placeholder)
+- [[Commands & Features]()](link_placeholder)
+- [[Troubleshooting]()](link_placeholder)
